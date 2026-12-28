@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "manlingshi": {
+      "type": "http",
+      "url": "https://mcp.manlingshi.com/mcp"
+    }
+  }
+}

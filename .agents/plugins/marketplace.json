@@ -1,0 +1,20 @@
+{
+  "name": "open",
+  "interface": {
+    "displayName": "漫灵师"
+  },
+  "plugins": [
+    {
+      "name": "manlingshi",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

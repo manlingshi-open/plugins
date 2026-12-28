@@ -1,0 +1,30 @@
+{
+  "name": "manlingshi",
+  "version": "0.1.0",
+  "description": "在漫灵师里做短剧、漫剧、短视频和创意广告：写剧本，建角色和场景，铺画布，报价后生成图片、视频和声音，再剪成片导出。",
+  "keywords": [
+    "manlingshi",
+    "漫灵师",
+    "短剧",
+    "漫剧",
+    "短视频",
+    "广告",
+    "video-generation",
+    "mcp"
+  ],
+  "homepage": "https://www.manlingshi.com/plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": {
+    "manlingshi": {
+      "url": "https://mcp.manlingshi.com/mcp"
+    }
+  },
+  "interface": {
+    "displayName": "漫灵师",
+    "shortDescription": "写剧本、铺画布、生成图片和视频、剪成片",
+    "longDescription": "在漫灵师里做短剧、漫剧、短视频和创意广告：写剧本，建角色和场景，铺画布，报价后生成图片、视频和声音，再剪成片导出。",
+    "developerName": "漫灵师",
+    "websiteURL": "https://www.manlingshi.com/plugins"
+  }
+}

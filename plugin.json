@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "manlingshi",
+  "version": "0.1.0",
+  "description": "在漫灵师里做短剧、漫剧、短视频和创意广告：写剧本，建角色和场景，铺画布，报价后生成图片、视频和声音，再剪成片导出。",
+  "author": {
+    "name": "漫灵师",
+    "url": "https://www.manlingshi.com/plugins"
+  },
+  "homepage": "https://www.manlingshi.com/plugins",
+  "repository": "https://github.com/manlingshi-open/plugins",
+  "license": "MIT",
+  "keywords": [
+    "manlingshi",
+    "漫灵师",
+    "短剧",
+    "漫剧",
+    "短视频",
+    "广告",
+    "video-generation",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "漫灵师",
+        "shortDescription": "写剧本、铺画布、生成图片和视频、剪成片",
+        "longDescription": "在漫灵师里做短剧、漫剧、短视频和创意广告：写剧本，建角色和场景，铺画布，报价后生成图片、视频和声音，再剪成片导出。",
+        "developerName": "漫灵师",
+        "category": "Creativity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://www.manlingshi.com/plugins",
+        "privacyPolicyURL": "https://www.manlingshi.com/legal/privacy",
+        "termsOfServiceURL": "https://www.manlingshi.com/legal/terms",
+        "defaultPrompt": [
+          "看看我在漫灵师里有哪些项目，还有多少积分",
+          "把第3集拆成镜头，铺到画布上，先别生成",
+          "用我传到项目里的那张鞋的图，三个视频模型各跑一版5秒的，我要对比"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
